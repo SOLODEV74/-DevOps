@@ -16,6 +16,7 @@ for item in f.iterdir():
         counts[file] = 1
 print(counts)
 
+input("Для выхода нажми Enter.....")
 
     
 
